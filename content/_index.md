@@ -15,6 +15,37 @@ Welcome to HTGAA@BioClub! [BioClub Tokyo](https://bioclub.tokyo) is one of the G
 The call for HTGAA 2027 will go live in the beginning of January 2027. Once it is live, it will be linked here.
 {{< /callout >}}
 
+<!--
+
+# Application Form for [HTGAA 2026](https://2026a.htgaa.org/ )
+
+David Kong shared the [Application Form](https://forms.gle/CHt6Vd3FPgRU9zXp8) for the [*How to Grow (Almost) Anything 2026*](https://2026a.htgaa.org/) Course on his [Instagram](https://www.instagram.com/p/DTIx5mvgBgr/), [X](https://x.com/davidsunkong/status/2008282342087934353) and [LinkedIn](https://www.linkedin.com/posts/davidsunkong_syntheticbiology-htgaa-synbio-activity-7414010660658946049-xWM9/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAADTOVcBe1e_ZpiJ2AotNm5FnUIlRuXWV44) accounts.
+
+
+{{< callout caution "Application Form">}}
+[Application Form](https://forms.gle/CHt6Vd3FPgRU9zXp8), Deadline: January ~~16th~~ ~~23rd~~ 31st 2026, 23:59 ET
+Course Start: February 3rd 2026, 2pm ET
+{{< /callout >}}
+
+Please take your time and think carefully about your **Statement of Interest** in the Application Form. We want to know:
+
+ - *Why do you want to be a part of this course?*
+ - *What do you hope to get out of it?* 
+ 
+Please make use of the 2000 characters and please don't write short or AI-generated responses. These *Statements* **will** be read by the Global TAs and Course Organizers, if we feel - based on the **Statement of Interest** - that the applicant is not a good fit for the course, we will not accept them.
+
+## Application Timeline
+
+1. Submit Application Form in time!
+2. ~~Participate~~ Watch [Bio Bootcamp](2026/bootcamp) Recordings (optional)
+3. Come to Class #1 on **February 3rd, 2-5PM EST** (mandatory)
+4. Do Homework until Class #2 → if (submitted on time && OK) → ***Committed Listener***
+5. No Homework → ***Global Listener***
+6. Come to the BioClub Node Meetings & present your homework.
+
+*Attendance will be take at BioClub Node Reviews.*
+
+-->
 
 # Meeting Times
 
@@ -189,7 +220,7 @@ HTGAA shares its ideas and goal with HTMAA and the FabAcademy, it started as a s
 
 #### Access to Lecture Videos
 
-- **Are the lecture video free for everyone?**
+- **Are the lecture videos free for everyone?**
 The live lecture and recorded lecture videos require a password, which is only given to registered *Global* and *Committed Listeners*. Students are not allowed to share that password publicly.
 
 #### HTGAA Asia?
@@ -201,33 +232,3 @@ Now we have the concept of Global HTGAA node, and BioClub Tokyo is one of these 
 
 
 
-<!--
-
-# Application Form for [HTGAA 2026](https://2026a.htgaa.org/ )
-
-David Kong shared the [Application Form](https://forms.gle/CHt6Vd3FPgRU9zXp8) for the [*How to Grow (Almost) Anything 2026*](https://2026a.htgaa.org/) Course on his [Instagram](https://www.instagram.com/p/DTIx5mvgBgr/), [X](https://x.com/davidsunkong/status/2008282342087934353) and [LinkedIn](https://www.linkedin.com/posts/davidsunkong_syntheticbiology-htgaa-synbio-activity-7414010660658946049-xWM9/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAADTOVcBe1e_ZpiJ2AotNm5FnUIlRuXWV44) accounts.
-
-
-{{< callout caution "Application Form">}}
-[Application Form](https://forms.gle/CHt6Vd3FPgRU9zXp8), Deadline: January ~~16th~~ ~~23rd~~ 31st  2026, 23:59 ET
-Course Start: February 3rd 2026, 2pm ET
-{{< /callout >}}
-
-Please take your time and think carefully about your **Statement of Interest** in the Application Form. We want to know:
-
- - *Why do you want to be a part of this course?*
- - *What do you hope to get out of it?* 
- 
-Please make use of the 2000 characters and please don't write short or AI-generated responses. These *Statements* **will** be read by the Global TAs and Course Organizers, if we feel - based on the **Statement of Interest** - that the applicant is not a good fit for the course, we will not accept them.
-
-## Application Timeline
-
-1. Submit Application Form in time!
-2. ~~Participate~~ Watch [Bio Bootcamp](2026/bootcamp) Recordings (optional)
-3. Come to Class #1 on **February 3rd, 2-5PM EST** (mandatory)
-4. Do Homework until Class #2 → if (submitted on time && OK) → ***Committed Listener***
-5. No Homework → ***Global Listener***
-
-*Attendance will be taken at Classes, Recitations and Node Reviews.*
-
--->
