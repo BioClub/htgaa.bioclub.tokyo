@@ -1,5 +1,5 @@
 baseURL = 'https://htgaa.bioclub.tokyo/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'HTGAA @BioClub Tokyo'
 github = 'https://github.com/owner/repo'
 
