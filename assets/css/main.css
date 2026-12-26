@@ -513,6 +513,13 @@ code .number {
 table {
   line-height: 1.5em;
 }
+table th {
+  background-color: #f0f0f0;
+}
 table td {
   vertical-align: top;
 }
+table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+

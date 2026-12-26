@@ -79,6 +79,8 @@ Please make use of the 2000 characters and please don't write short or AI-genera
 
 Global Classes, Recitatons and Labs. Classes and Recitations can be access live or recorded. Labs are for MIT/Harvard registered students only. During some labs, a live-stream might be available.
 
+Classes are on *Tuesdays 14:00-17:00 ET*, Recitations on *Wednesdays 17:00-18:00 ET*.
+
 | Week | Class | Recitation | 
 | :--- | :---- | :--------- |
 | <span class="week">1</span>  | <span class="date">Feb. 2nd</span>    **Course Overview Principles & Practices**<br />*David Kong, Joe Jacobson, George Church, Megan Palmer* | <span class="date">Feb. 3rd</span> Ethics, Building your Student Page |
@@ -95,7 +97,7 @@ Global Classes, Recitatons and Labs. Classes and Recitations can be access live 
 | <span class="week">12</span> | <span class="date">April 20th</span>  **Mammalian Synthetic Biology**<br />*Ron Weiss* | <span class="date">April 21st</span>  Neuromorphic Circuits and Biomaterials<br />Evan Holbrook |
 | <span class="week">13</span> | <span class="date">April 27th</span>  **Building Genomes**<br />*George Church, John Glass, Jef Boeke* | <span class="date">April 28th</span> CRISPR-based Metabolic Engineering |
 | <span class="week">14</span> | <span class="date">May 4th</span>     **Bio Design & Bio Fabrication**<br />*Suzanne Lee, Christina Agapakis* | <span class="date">May 5th</span> <span class="no">No Recitation</span> |
-| <span class="week">15</span> | <span class="date">May 11th</span>    **Final Presentations<br />*MIT/Harvard Students* | <span class="date">May 12th</span> **Final Presentations**</br> *Committed Listeners* |
+| <span class="week">15</span> | <span class="date">May 11th</span>    **Final Presentations**<br />*MIT/Harvard Students* | <span class="date">May 12th</span> **Final Presentations**</br> *Committed Listeners* |
 
 
 # Recordings
