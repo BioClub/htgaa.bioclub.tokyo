@@ -12,7 +12,7 @@ Welcome to HTGAA@BioClub! [BioClub Tokyo](https://bioclub.tokyo) is one of the G
 # Upcoming 
 
 {{< callout "How can I join HTGAA 2027?">}}
-The call for HTGAA 2027 will go live in the beginning of January 2027. Once it is live, it will be linked here.
+The Application Form for HTGAA 2027 will go live in the beginning of January 2027. Once it is live, we will also shared it here.
 {{< /callout >}}
 
 <!--
@@ -47,75 +47,55 @@ Please make use of the 2000 characters and please don't write short or AI-genera
 
 -->
 
-# Meeting Times
+# Weekly Meeting Times
 
-### Global Schedule
+### Global MIT Weekly Meeting Times
 
 {{< callout >}}
 - **HTGAA Class:** Tuesdays 14:00-17:00 ET at MIT Zoom (TBC)
 - **HTGAA Recitation:** Wednesdays 17:00-18:00 ET at MIT Zoom (TBC)
 {{< /callout >}}
 
-<small>See the Timetable for an overview of the classes and dates. The MIT Zoom link will be shared with Global & Committed Listeners.</small>
+<small>See the Timetable for an overview of the classes and dates. The MIT Zoom link will be shared with Global & Committed Listeners. Live participation is encouraged.</small>
 
-###  BioClub Schedule
+###  BioClub Weekly Meeting Times
 
 {{< callout >}}
-- **BioClub Tokyo Class Reviews:** Fridays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
-- **BioClub Tokyo Homework Reviews:** Tuesdays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
+- **BioClub Tokyo Class Reviews:** Thursdays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
+- **BioClub Tokyo Homework Reviews:** Mondays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
 {{< /callout >}}
 
-<small>Participation in more than 60% of the BioClub nodes meetings is a hard requirement for BioClub Committed Listeners tog graduate.</small>
+<small>Participation in more than 60% of the BioClub nodes meetings is a hard requirement for BioClub Committed Listeners to graduate and receive the certificate. Students are expected to present their homework at the Monday Homework Review Meetings. Random students will be called to present each week.</small>
 
-# Schedeule
+# Class Schedule
 
 ## Bio Bootcamp
 
 {{< callout "Bio Bootcamp">}}
-**25. - 29. January 2027**. A great way to get started, refresh your memory about biology and learn more about the cours. Free and highly recommended.
+**25. - 29. January 2027**. A great way to get started, refresh your memory about biology and learn more about the cours. Free and highly recommended. Details to be announced.
 {{< /callout >}}
 
-## Classes, Recitations (TBC)
+## Classes & Recitations (TBC)
 
 Global Classes, Recitatons and Labs. Classes and Recitations can be access live or recorded. Labs are for MIT/Harvard registered students only. During some labs, a live-stream might be available.
 
-
-| # | Type | Date | Topic | Lecturer(s) |  
-| :--- | :--- | :--- | :---- | :------- | 
-| 1  | Class      | 2.2.  | **Course Overview Principles & Practices** | D. Kong, J. Jacobson, G. Church, M. Palmer |
-|    | Recitation | 3.2.  | Ethics, Building your Student Page | |
-| 2  | Class      | 9.2.  | **DNA Read/Write/Edit** | J. Jacobson, G. Church, E. LeProust |
-|    | Recitation | 10.2. | TBA | |
-| 3  | Class      | 15.2. | *No Class* |  |
-|    | Recitation | 16.2. | Automation & Cloud Labs | Ronan |
-| 4  | Class      | 22.2. | **Genetic Circuits: Assembly Technologies** | D. Densmore, T. Haddock |
-|    | Recitation | 23.2. | PCR, Gibson Assembly | Eyal and Ronan |
-| 5  | Class      | 2.3.  | **How to Genetically Engineer Almost Anything** | |
-|    | Recitation | 3.3.  | Cultivarium | |
-| 6  | Class      | 9.3.  | **Protein Design Pt 1** | S. Zhang & Thras |
-|    | Recitation | 10.3. | TBA | |
-| 7  | Class      | 16.3. | **Protein Design Pt 2** | G. Corso, J. Lucks, P. Chatterjee |
-|    | Recitation | 17.3. | TBA | |
-| 8  | Class      | 23.3. | *No Class, Springbreak* | |
-|    | Recitation | 35.3. | *No Recitation, Springbreak*  | |
-| 9  | Class      | 30.3. | **Cell-Free Protein Synthesis & Systems** | K. Adamala, P. Nguyen, A. Huang |
-|    | Recitation | 31.3. | *Cell-free protein synthesis*  | |
-| 10 | Class      | 6.4.  | **AI & Cloud Labs** | R. Shetty & R. Wegrzyn |
-|    | Recitation | 7.4.  | *Cloud Labs*  | |
-| 11 | Class      | 13.4. | **Advanced Imaging and Measurement Tech** | E. Daugharthy, L. Morrison |
-|    | Recitation | 14.4. | *Mass Spectrometry*  | Waters Corp. Team |
-| 12 | Class      | 20.4. | **Mammalian Synthetic Biology** | R. Weiss |
-|    | Recitation | 21.4. | *Neuromorphic Circuits and Biomaterials *  | E. Holbrook |
-| 13 | Class      | 27.4. | **Building Genomes** | G. Church, J. Glass, J. Boeke |
-|    | Recitation | 28.4. | *CRISPR-based Metabolic Engineering *  |  |
-| 14 | Class      | 4.5. | **Bio Design & Bio Fabrication** | S. Lee, Ch. Agapakis |
-|    | Recitation | 5.5. | *No Recitation*  |  |
-| 15 | Presentations | 11.5. | **Final Presentations MIT/Harvard** |  |
-|    | Presentations | 12.5. | **Final Presentations Committed Listeners**  |  |
-
-
-<small>About date notation: 2.2. → 2nd of February, 28.4. → 4th of April</small>
-
+| Week | Class | Recitation | 
+| :--- | :---- | :--------- |
+| <span class="week">1</span>  | <span class="date">Feb. 2nd</span>    **Course Overview Principles & Practices**<br />*David Kong, Joe Jacobson, George Church, Megan Palmer* | <span class="date">Feb. 3rd</span> Ethics, Building your Student Page |
+| <span class="week">2</span>  | <span class="date">Feb. 9th</span>    **DNA Read/Write/Edit**<br />*Joe Jacobson, George Church, Emily LeProust* | <span class="date">Feb. 10th</span> <br /> TBA | 
+| <span class="week">3</span>  | <span class="date">Feb. 15th</span>   <span class="no">No Class</span>| <span class="date">Feb. 16th</span> Automation & Cloud Labs<br />*Ronan* | 
+| <span class="week">4</span>  | <span class="date">Feb. 22nd</span>   **Genetic Circuits: Assembly Technologies**<br />*Doug Densmore, Trace Haddock*| <span class="date">Feb. 23rd</span> PCR, Gibson Assembly<br />*Eyal and Ronan* |
+| <span class="week">5</span>  | <span class="date">March 2nd</span>   **How to Genetically Engineer Almost Anything**<br />TBA | <span class="date">March 3rd</span> Cultivarium |
+| <span class="week">6</span>  | <span class="date">March 9th</span>   **Protein Design Pt 1**<br /> *Shuguang Zhang, Thras* | <span class="date">March 10th</span> <br /> TBA |
+| <span class="week">7</span>  | <span class="date">March 16th</span>  **Protein Design Pt 2**<br /> *Gabriele Corso, Julius Lucks, Pranm Chatterjee* | <span class="date">March 17th</span> <br /> TBA |
+| <span class="week">8</span>  | <span class="date">March 23rd</span>  <span class="no">No Class</span><br />*Springbreak* | <span class="date">March 24th</span> <span class="no">No Recitation</span><br />*Springbreak* |
+| <span class="week">9</span>  | <span class="date">March 30th</span>  **Cell-Free Protein Synthesis & Systems**<br />*Kate Adamala, Peter Nguyen, Ally Huang*| <span class="date">March 31st</span> Cell-free protein synthesis |
+| <span class="week">10</span> | <span class="date">April 6th</span>   **AI & Cloud Labs**<br />R. Shetty & R. Wegrzyn | <span class="date">April 7th</span> Cloud Labs |
+| <span class="week">11</span> | <span class="date">April 13th</span>  **Advanced Imaging and Measurement Tech**<br />*Evan Daugharthy, Lindsay Morrison* | <span class="date">April 14th</span>  Mass Spectrometry<br />Waters Corp. Team |
+| <span class="week">12</span> | <span class="date">April 20th</span>  **Mammalian Synthetic Biology**<br />*Ron Weiss* | <span class="date">April 21st</span>  Neuromorphic Circuits and Biomaterials<br />Evan Holbrook |
+| <span class="week">13</span> | <span class="date">April 27th</span>  **Building Genomes**<br />*George Church, John Glass, Jef Boeke* | <span class="date">April 28th</span> CRISPR-based Metabolic Engineering |
+| <span class="week">14</span> | <span class="date">May 4th</span>     **Bio Design & Bio Fabrication**<br />*Suzanne Lee, Christina Agapakis* | <span class="date">May 5th</span> <span class="no">No Recitation</span> |
+| <span class="week">15</span> | <span class="date">May 11th</span>    **Final Presentations<br />*MIT/Harvard Students* | <span class="date">May 12th</span> **Final Presentations**</br> *Committed Listeners* |
 
 
 
@@ -180,6 +160,9 @@ We will distingish between *Global TAs* and *Committed TA*. CTAs are also expect
 
 - **How shall I choose a node?**
 Choose the node that is closest to your and - more importantly - whose node meeting you can attend on a regular basis.
+
+- **Why should I choose BioClub Tokyo?**
+Make your choice based on your availability for the node meetings. You can't be a CL if you don't come to at least 60% of the node meetings. Feel free to join us during the 1st week to find out more about BioClub and the BioClub TAs.
 
 #### Course Language
 

@@ -488,3 +488,31 @@ code .number {
   background-color: #ffc;
   color: #000;
 }
+
+/* HTGAA 2026 table */
+
+.week {
+  font-weight: 500;
+  padding: 0.2em 0.75em;
+  color: #fff;
+  background: #f00;
+  border-radius: 2em;
+}
+.date {
+  font-size: 0.8em;
+  padding: 0.2em 0.75em;
+  background: #ddd;
+  border-radius: 2em;
+}
+.no {
+  font-size: 0.8em;
+  padding: 0.2em 0.75em;
+  background: #ff0;
+  border-radius: 2em;
+}
+table {
+  line-height: 1.5em;
+}
+table td {
+  vertical-align: top;
+}
