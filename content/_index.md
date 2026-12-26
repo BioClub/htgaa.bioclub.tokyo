@@ -61,8 +61,8 @@ Please make use of the 2000 characters and please don't write short or AI-genera
 ###  BioClub Weekly Meeting Times
 
 {{< callout >}}
-- **BioClub Tokyo Class Reviews:** Thursdays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
-- **BioClub Tokyo Homework Reviews:** Mondays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
+- **BioClub Tokyo Class Reviews:** Fridays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
+- **BioClub Tokyo Homework Reviews:** Tuesdays 16:00-17:00 JST at [BioClub Zoom](https://zoom.bioclub.tokyo)
 {{< /callout >}}
 
 <small>Participation in more than 60% of the BioClub nodes meetings is a hard requirement for BioClub Committed Listeners to graduate and receive the certificate. Students are expected to present their homework at the Monday Homework Review Meetings. Random students will be called to present each week.</small>
@@ -98,6 +98,9 @@ Global Classes, Recitatons and Labs. Classes and Recitations can be access live 
 | <span class="week">15</span> | <span class="date">May 11th</span>    **Final Presentations<br />*MIT/Harvard Students* | <span class="date">May 12th</span> **Final Presentations**</br> *Committed Listeners* |
 
 
+# Recordings
+
+Links to recordings of Lectures, Recitations and Node Meetings.
 
 
 # Global Listeners, Committed Listeners, In-Person Experiments & Local Node Fees
@@ -121,6 +124,19 @@ The constant checking of attendance, homework and participation required for the
 | Global Listeners    | GL     | ✅    | Optional     | Optional      | ❌          | ❌     | ❌     |
 | Committed Listeners | CL     | ✅    | Required     | Required      | Required    | ✅     | ✅     | 
 
+### How Can I become a Committed Listener?
+
+Committed Listeners (CLs) needs to pass a number of Milestones during the course - to keep their status of *Committed Listener*.
+
+| Milestone   | Requirements  |
+| :---------- | :------------ |
+| **Milestone&nbsp;0** | Fill out the HTGAA Registration Form (forthcoming), and join Class #1. |
+| **Milestone&nbsp;1** | Submit Homework 1 (HW1) on time. The TAs will check all the CL homework - and if satisfactory, you will be assigned a node, based on your preferences. |
+| **Milestone&nbsp;2** | Make HW1 - HW5. TAs will check. |
+| **Milestone&nbsp;3** | Make Mid-term Slides & present them at the node meeting. |
+| ... | *more to come* |
+
+<small>Failure to reach the Milestones will result in the termination of the student's CL status.</small>
 
 ### Local Node Fees
 
