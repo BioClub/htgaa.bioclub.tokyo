@@ -12,7 +12,7 @@ Welcome to HTGAA@BioClub! [BioClub Tokyo](https://bioclub.tokyo) is one of the G
 # Upcoming 
 
 {{< callout "How can I join HTGAA 2027?">}}
-The Application Form for HTGAA 2027 will go live in the beginning of January 2027. Once it is live, we will also shared it here.
+The Application Form for HTGAA 2027 will go live in the beginning of January 2027. Once it is live, we will also share it here.
 {{< /callout >}}
 
 <!--
@@ -198,7 +198,9 @@ If you already have access to the HTGAA Forum, please me (Georg Tremmel) there. 
 You can join the Global HTGAA as a *Global Listener* for free, but becoming a *Committed Listeners* at BioClub requires the payment of a Local Node Fee.
 
 - **Can I get a student or any other discount to be a Committed Listener?**  
-The local node fee is waived for graduates of the HTBAA@BioClub course, as they demonstrated their committment. Sorry, no other discounts. If you want to take HTGAA as a CL for free, we suggest you do HTBAA in fall first.
+The local node fee is waived for graduates of the HTBAA@BioClub course, as they demonstrated their committment. There are currenly no plans for other discounts.
+If you want to take HTGAA as a CL for free, we suggest you do HTBAA in fall first.
+For potential sponsors: If you are planning to sponsor scholarships for HTGAA Committed Listeners, please to get in touch.
 
 #### Workload & Dropping Out
 
