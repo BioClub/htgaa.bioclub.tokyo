@@ -9,14 +9,14 @@
 </head>
 <body>
 
-{{ $image := resources.Get "images/htgaa26_header.jpg" }}
+{{ with .Params.header_image }}{{ with $image := resources.Get . }}
 <img id="headerimage" src="{{ $image.RelPermalink }}">
-
+{{ end }}{{ end }}
 <div id="page">
 
 <div id="header">
   <div id="description">
-    🧬 <a href='{{ .Param "htgaa_link" }}'>{{ .Param "htgaa_title" }}</a>
+    🧬 <a href='{{ .Params.htgaa_link }}'>{{ .Params.htgaa_title }}</a>
     @<a href="https://www.bioclub.tokyo">BioClub Tokyo</a> 🇯🇵
   </div>
   <div id="title">

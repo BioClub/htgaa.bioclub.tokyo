@@ -4,6 +4,7 @@ title = 'HTGAA 2027 @ BioClub Tokyo'
 [params]
   htgaa_title = 'How to Grow (Almost) Anything 2027'
   htgaa_link = 'https://2027a.htgaa.org'
+  header_image = 'images/htgaa27_header_placeholder.jpg'
 draft = false
 +++
  
@@ -202,6 +203,15 @@ The local node fee is waived for graduates of the HTBAA@BioClub course, as they 
 If you want to take HTGAA as a CL for free, we suggest you do HTBAA in fall first.
 For potential sponsors: If you are planning to sponsor scholarships for HTGAA Committed Listeners, please to get in touch.
 
+- **Why does BioClub charge a Local Node Fee when other nodes don't?**
+BioClub and the other international nodes don't get financial support to run the local side of the course. The addition of Certificiates put a high strain on the local organizers, thereforerunning the course *with* certificates for *free* is no longer possible. If you can' afford the local node fee, see the discounts sections on how to join as a CL at BioClub for free.
+
+- **How much do similar courses charge**?
+[FabAcademy charges $5000](https://fabacademy.org/apply/fees.html) for course of similar length, which divided up into global and local costs. [FabFutures charge $700](https://futures.academany.org/classes/data-science/) for a one-month course. 
+
+- **What happens to the Local Node Fees paid to BioClub**?
+The local node fees are paid to the BioClub NPO, from where the fund will be allocated towards the upkeep to the community and the lab.
+
 #### Workload & Dropping Out
 
 - **What if I can not continue to be CL due to the workload/other circumstances?**
@@ -211,10 +221,16 @@ Then you can join the next round (or HTBAA) better prepared.
 #### Experiments
 
 - **Do I need to be a Committed Listener to participate in the cloud experiments?**
-Yes, you need to be a Committed Listener to participate in the cloud experiments.
+Yes, you need to be a Committed Listener to join the cloud experiments.
 
 - **Can I join HTGAA experiments at BioClub Tokyo?**
 Running HTGAA experiments at BioClub Tokyo is not cheap. We could follow the weekly experiment schedule of HTGAA, but this would require the financial committment of at least 4 in-person students.
+
+- **I don't have a node nearby, can I open my own node?**
+Yes, you can. The pathways is as follows, assuming you already have the lab infrastructure: 
+- 1. Take the course as a student
+- 2. Teach the course as a TA
+- 3. If you lab and your team passes the evaluation, you can become a node!
 
 #### Academies
 

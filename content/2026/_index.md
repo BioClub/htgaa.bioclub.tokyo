@@ -4,6 +4,7 @@ title = 'HTGAA 2026 @ BioClub Tokyo'
 [params]
   htgaa_title = 'How to Grow (Almost) Anything 2026'
   htgaa_link = 'https://2026a.htgaa.org'
+  header_image = 'images/htgaa26_header.jpg'
 draft = false
 +++
 
